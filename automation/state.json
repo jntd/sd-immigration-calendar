@@ -9,19 +9,19 @@
   "maac": 0,
   "casafamiliar": 0,
   "jfs": 0,
-  "alliancesd": 1
+  "alliancesd": 0
  },
  "last_collect": {
-  "date": "2026-11-28",
-  "window_end": "2026-12-29",
+  "date": "2026-11-29",
+  "window_end": "2026-12-30",
   "sources": {
    "sdcl": {
     "ok": true,
-    "events": 90
+    "events": 93
    },
    "oceanside": {
     "ok": true,
-    "events": 26
+    "events": 27
    },
    "escondido": {
     "ok": true,
@@ -52,14 +52,14 @@
     "events": 5
    },
    "alliancesd": {
-    "ok": false,
-    "error": "the page layout changed; no event listings found"
+    "ok": true,
+    "events": 0
    }
   }
  },
  "last_publish": {
-  "when": "2026-11-28 12:56",
-  "events": 90,
+  "when": "2026-11-29 13:19",
+  "events": 91,
   "held": false,
   "changed": [
    "all",
