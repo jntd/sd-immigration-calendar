@@ -1,15 +1,15 @@
 # Calendar status
 
-Last automated run: 2026-11-29 13:19 Pacific
+Last automated run: 2026-11-30 19:54 Pacific
 
-Published: 91 events (feeds changed: all, esl)
+Published: 91 events (feeds changed: all, citizenship-legal, esl)
 
 | Feed | Events |
 |---|---|
 | all | 91 |
-| citizenship-legal | 18 |
+| citizenship-legal | 19 |
 | rights-civic | 1 |
-| esl | 56 |
+| esl | 55 |
 | tabling | 4 |
 | possibly | 12 |
 
@@ -17,7 +17,7 @@ Published: 91 events (feeds changed: all, esl)
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 93 |
+| sdcl | ok | 90 |
 | oceanside | ok | 27 |
 | escondido | ok | 4 |
 | coronado | ok | 22 |
@@ -38,3 +38,7 @@ New titles are held back from the calendar until the weekly AI pass judges them.
 ## Handout
 
 Newest: two weeks from 2026-11-23, 16 entries, 2 pages. Permanent link: `handout.pdf`; dated copies in `handouts/`.
+
+## Handout
+
+Newest: two weeks from 2026-11-30, 17 entries, 2 pages. Permanent link: `handout.pdf`; dated copies in `handouts/`.
