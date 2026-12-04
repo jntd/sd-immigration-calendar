@@ -1,39 +1,40 @@
 # Calendar status
 
-Last automated run: 2026-12-03 07:54 Pacific
+Last automated run: 2026-12-04 13:30 Pacific
 
-Published: 69 events (feeds changed: all, citizenship-legal, esl, possibly)
+Published: 63 events (feeds changed: all, esl, tabling)
 
 | Feed | Events |
 |---|---|
-| all | 69 |
+| all | 63 |
 | citizenship-legal | 12 |
 | rights-civic | 1 |
-| esl | 44 |
-| tabling | 4 |
+| esl | 39 |
+| tabling | 3 |
 | possibly | 8 |
 
 ## Sources collected automatically
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 73 |
-| oceanside | ok | 23 |
-| escondido | ok | 4 |
+| sdcl | ok | 67 |
+| oceanside | ok | 22 |
+| escondido | ok | 3 |
 | coronado | ok | 18 |
 | lassd | ok | 1 |
-| sdvlp | ok | 2 |
-| maac | ok | 7 |
-| casafamiliar | ok | 6 |
-| jfs | ok | 3 |
+| sdvlp | ok | 1 |
+| maac | ok | 5 |
+| casafamiliar | ok | 8 |
+| jfs | ok | 5 |
 | alliancesd | ok | 0 |
 
 Carlsbad, Chula Vista, National City, Instagram and the other agency pages come from the monthly hand-run pass.
 
-## Waiting for a decision: 0 new titles
+## Waiting for a decision: 1 new titles
 
 New titles are held back from the calendar until the weekly AI pass judges them.
 
+- casafamiliar: Free Workshop: Save Money & Build Credit in 2027 with Lending Circles
 
 ## Handout
 
