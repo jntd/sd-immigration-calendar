@@ -12,8 +12,8 @@
   "alliancesd": 0
  },
  "last_collect": {
-  "date": "2026-12-04",
-  "window_end": "2027-01-04",
+  "date": "2026-12-05",
+  "window_end": "2027-01-05",
   "sources": {
    "sdcl": {
     "ok": true,
@@ -21,15 +21,15 @@
    },
    "oceanside": {
     "ok": true,
-    "events": 22
+    "events": 26
    },
    "escondido": {
     "ok": true,
-    "events": 3
+    "events": 2
    },
    "coronado": {
     "ok": true,
-    "events": 18
+    "events": 16
    },
    "lassd": {
     "ok": true,
@@ -58,13 +58,13 @@
   }
  },
  "last_publish": {
-  "when": "2026-12-04 13:30",
-  "events": 63,
+  "when": "2026-12-05 13:18",
+  "events": 62,
   "held": false,
   "changed": [
    "all",
    "esl",
-   "tabling"
+   "possibly"
   ]
  },
  "last_handout": {
