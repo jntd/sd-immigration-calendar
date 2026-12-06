@@ -1,30 +1,30 @@
 # Calendar status
 
-Last automated run: 2026-12-05 13:18 Pacific
+Last automated run: 2026-12-06 13:19 Pacific
 
-Published: 62 events (feeds changed: all, esl, possibly)
+Published: 66 events (feeds changed: all, citizenship-legal, esl, possibly)
 
 | Feed | Events |
 |---|---|
-| all | 62 |
-| citizenship-legal | 12 |
+| all | 66 |
+| citizenship-legal | 13 |
 | rights-civic | 1 |
-| esl | 39 |
+| esl | 41 |
 | tabling | 3 |
-| possibly | 7 |
+| possibly | 8 |
 
 ## Sources collected automatically
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 67 |
-| oceanside | ok | 26 |
+| sdcl | ok | 69 |
+| oceanside | ok | 28 |
 | escondido | ok | 2 |
-| coronado | ok | 16 |
+| coronado | ok | 18 |
 | lassd | ok | 1 |
 | sdvlp | ok | 1 |
-| maac | ok | 5 |
-| casafamiliar | ok | 8 |
+| maac | ok | 6 |
+| casafamiliar | ok | 9 |
 | jfs | ok | 5 |
 | alliancesd | ok | 0 |
 
