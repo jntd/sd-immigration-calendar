@@ -22,45 +22,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4720-1796724000-1796727600@www.lassd.org
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
-DTSTART;TZID=America/Los_Angeles:20261208T100000
-DTEND;TZID=America/Los_Angeles:20261208T110000
-SUMMARY:Fair Housing Basics
-LOCATION:https://www.lassd.org/event/fair-housing-basics-47/
-DESCRIPTION:Fair Housing Basics on Dec 8\, 2026\, 10:00 AM – 11:00 AM at:
-  https://attendee.gotowebinar.com/register/4163910366108158042 Join Legal 
- Aid for a free webinar on your rights and responsibilities under anti-disc
- rimination laws. This training is open to anyone.\n\nMore info: https://ww
- w.lassd.org/event/fair-housing-basics-47/\nListed by: Legal Aid Society of
-  San Diego
-CATEGORIES:Housing,Rights & civic,Possibly relevant
-END:VEVENT
-BEGIN:VEVENT
-UID:10353-1796749200-1796752800@www.casafamiliar.org
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
-DTSTART;TZID=America/Los_Angeles:20261208T170000
-DTEND;TZID=America/Los_Angeles:20261208T180000
-SUMMARY:How to Apply to Affordable Housing
-LOCATION:A Reason to Survive (ARTS)\, 200 E 12th St\, National City\, CA\, 
- 91950\, United States
-DESCRIPTION:Join us for a FREE workshop designed to help residents better u
- nderstand the Affordable Housing application process. What we will cover: 
- What is Affordable Housing Eligibility and Income Limits Overview of the a
- pplication process Review the required documentation for your application 
- Childcare and …\n\nMore info: https://www.casafamiliar.org/event/how-to-
- apply-to-affordable-housing-arts-2/\nListed by: Casa Familiar
-CATEGORIES:Housing,Rights & civic,Possibly relevant
-END:VEVENT
-BEGIN:VEVENT
 UID:3600886054377bb0dc02@sd-immigration-calendar
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
+DTSTAMP:20261210T041207Z
+LAST-MODIFIED:20261210T041207Z
+SEQUENCE:1684
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 SUMMARY:We the People: Claim Our Collective Power – Virtual Civic Engagem
  ent Training (Spanish session)
@@ -73,9 +38,9 @@ CATEGORIES:Online,Spanish,Rights & civic,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:10291-1797354000-1797357600@www.casafamiliar.org
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
+DTSTAMP:20261210T041207Z
+LAST-MODIFIED:20261210T041207Z
+SEQUENCE:1684
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T180000
 SUMMARY:How to Apply to Affordable Housing
@@ -91,9 +56,9 @@ CATEGORIES:Housing,Rights & civic,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:69a23460491b809c6f1d0cfe@sdcl.bibliocommons.com
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
+DTSTAMP:20261210T041207Z
+LAST-MODIFIED:20261210T041207Z
+SEQUENCE:1684
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 DTEND;TZID=America/Los_Angeles:20261216T150000
 SUMMARY:CSA San Diego - Fair Housing Table Information Table
@@ -108,9 +73,9 @@ CATEGORIES:Housing,Rights & civic,Tabling,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca0@sdcl.bibliocommons.com
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
+DTSTAMP:20261210T041207Z
+LAST-MODIFIED:20261210T041207Z
+SEQUENCE:1684
 DTSTART;TZID=America/Los_Angeles:20261222T150000
 DTEND;TZID=America/Los_Angeles:20261222T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
@@ -125,9 +90,9 @@ CATEGORIES:Spanish,Tabling,Jobs & money,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca2@sdcl.bibliocommons.com
-DTSTAMP:20261208T030005Z
-LAST-MODIFIED:20261208T030005Z
-SEQUENCE:1635
+DTSTAMP:20261210T041207Z
+LAST-MODIFIED:20261210T041207Z
+SEQUENCE:1684
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
