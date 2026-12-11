@@ -1,32 +1,32 @@
 # Calendar status
 
-Last automated run: 2026-12-09 20:12 Pacific
+Last automated run: 2026-12-10 22:38 Pacific
 
-Published: 49 events (feeds changed: all, citizenship-legal, esl, tabling, possibly)
+Published: 42 events (feeds changed: all, citizenship-legal, esl, possibly)
 
 | Feed | Events |
 |---|---|
-| all | 49 |
-| citizenship-legal | 9 |
+| all | 42 |
+| citizenship-legal | 7 |
 | rights-civic | 1 |
-| esl | 31 |
+| esl | 27 |
 | tabling | 3 |
-| possibly | 5 |
+| possibly | 4 |
 
 ## Sources collected automatically
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 54 |
-| oceanside | ok | 23 |
+| sdcl | ok | 49 |
+| oceanside | ok | 22 |
 | escondido | ok | 3 |
-| coronado | ok | 20 |
-| lassd | FAILED (2 in a row): the address did not return a calendar feed | last good copy kept |
+| coronado | ok | 17 |
+| lassd | FAILED (3 in a row): the address did not return a calendar feed | last good copy kept |
 | sdvlp | ok | 1 |
 | maac | ok | 6 |
 | casafamiliar | ok | 5 |
-| jfs | ok | 2 |
-| alliancesd | FAILED (1 in a row): the page layout changed; no event listings found | last good copy kept |
+| jfs | ok | 0 |
+| alliancesd | ok | 0 |
 
 Carlsbad, Chula Vista, National City, Instagram and the other agency pages come from the monthly hand-run pass.
 
