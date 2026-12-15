@@ -4,40 +4,40 @@
   "oceanside": 0,
   "escondido": 0,
   "coronado": 0,
-  "lassd": 6,
-  "sdvlp": 0,
+  "lassd": 7,
+  "sdvlp": 1,
   "maac": 0,
   "casafamiliar": 0,
   "jfs": 0,
   "alliancesd": 0
  },
  "last_collect": {
-  "date": "2026-12-13",
-  "window_end": "2027-01-13",
+  "date": "2026-12-15",
+  "window_end": "2027-01-15",
   "sources": {
    "sdcl": {
     "ok": true,
-    "events": 47
+    "events": 48
    },
    "oceanside": {
     "ok": true,
-    "events": 28
+    "events": 27
    },
    "escondido": {
     "ok": true,
-    "events": 3
+    "events": 4
    },
    "coronado": {
     "ok": true,
-    "events": 18
+    "events": 22
    },
    "lassd": {
     "ok": false,
     "error": "the address did not return a calendar feed"
    },
    "sdvlp": {
-    "ok": true,
-    "events": 1
+    "ok": false,
+    "error": "the address did not return a calendar feed"
    },
    "maac": {
     "ok": true,
@@ -45,7 +45,7 @@
    },
    "casafamiliar": {
     "ok": true,
-    "events": 5
+    "events": 4
    },
    "jfs": {
     "ok": true,
@@ -58,12 +58,13 @@
   }
  },
  "last_publish": {
-  "when": "2026-12-13 20:25",
-  "events": 42,
+  "when": "2026-12-15 02:51",
+  "events": 45,
   "held": false,
   "changed": [
    "all",
    "citizenship-legal",
+   "rights-civic",
    "esl"
   ]
  },
