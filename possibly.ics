@@ -22,28 +22,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:10291-1797354000-1797357600@www.casafamiliar.org
-DTSTAMP:20261211T063814Z
-LAST-MODIFIED:20261211T063814Z
-SEQUENCE:1710
-DTSTART;TZID=America/Los_Angeles:20261215T170000
-DTEND;TZID=America/Los_Angeles:20261215T180000
-SUMMARY:How to Apply to Affordable Housing
-LOCATION:San Ysidro Library\, 4235 Beyer Boulevard San Diego\, CA\, San Die
- go\, 92173\, United States
-DESCRIPTION:Join us for a FREE workshop designed to help residents better u
- nderstand the Affordable Housing application process. What we will cover: 
- What is Affordable Housing Eligibility and Income Limits Overview of the a
- pplication process Review the required documentation for your application 
- Childcare and …\n\nMore info: https://www.casafamiliar.org/event/how-to-
- apply-to-affordable-housing-san-ysidro-2/\nListed by: Casa Familiar
-CATEGORIES:Housing,Rights & civic,Possibly relevant
-END:VEVENT
-BEGIN:VEVENT
 UID:69a23460491b809c6f1d0cfe@sdcl.bibliocommons.com
-DTSTAMP:20261211T063814Z
-LAST-MODIFIED:20261211T063814Z
-SEQUENCE:1710
+DTSTAMP:20261216T063527Z
+LAST-MODIFIED:20261216T063527Z
+SEQUENCE:1830
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 DTEND;TZID=America/Los_Angeles:20261216T150000
 SUMMARY:CSA San Diego - Fair Housing Table Information Table
@@ -58,9 +40,9 @@ CATEGORIES:Housing,Rights & civic,Tabling,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca0@sdcl.bibliocommons.com
-DTSTAMP:20261211T063814Z
-LAST-MODIFIED:20261211T063814Z
-SEQUENCE:1710
+DTSTAMP:20261216T063527Z
+LAST-MODIFIED:20261216T063527Z
+SEQUENCE:1830
 DTSTART;TZID=America/Los_Angeles:20261222T150000
 DTEND;TZID=America/Los_Angeles:20261222T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
@@ -75,9 +57,9 @@ CATEGORIES:Spanish,Tabling,Jobs & money,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca2@sdcl.bibliocommons.com
-DTSTAMP:20261211T063814Z
-LAST-MODIFIED:20261211T063814Z
-SEQUENCE:1710
+DTSTAMP:20261216T063527Z
+LAST-MODIFIED:20261216T063527Z
+SEQUENCE:1830
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
