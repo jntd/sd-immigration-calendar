@@ -4,28 +4,28 @@
   "oceanside": 0,
   "escondido": 0,
   "coronado": 0,
-  "lassd": 10,
-  "sdvlp": 4,
+  "lassd": 11,
+  "sdvlp": 5,
   "maac": 0,
   "casafamiliar": 0,
   "jfs": 0,
   "alliancesd": 0
  },
  "last_collect": {
-  "date": "2026-12-17",
-  "window_end": "2027-01-17",
+  "date": "2026-12-18",
+  "window_end": "2027-01-18",
   "sources": {
    "sdcl": {
     "ok": true,
-    "events": 38
+    "events": 32
    },
    "oceanside": {
     "ok": true,
-    "events": 24
+    "events": 23
    },
    "escondido": {
     "ok": true,
-    "events": 4
+    "events": 3
    },
    "coronado": {
     "ok": true,
@@ -41,11 +41,11 @@
    },
    "maac": {
     "ok": true,
-    "events": 5
+    "events": 4
    },
    "casafamiliar": {
     "ok": true,
-    "events": 2
+    "events": 1
    },
    "jfs": {
     "ok": true,
@@ -53,19 +53,18 @@
    },
    "alliancesd": {
     "ok": true,
-    "events": 0
+    "events": 2
    }
   }
  },
  "last_publish": {
-  "when": "2026-12-17 10:28",
-  "events": 33,
+  "when": "2026-12-18 10:08",
+  "events": 29,
   "held": false,
   "changed": [
    "all",
-   "citizenship-legal",
    "esl",
-   "possibly"
+   "tabling"
   ]
  },
  "last_handout": {

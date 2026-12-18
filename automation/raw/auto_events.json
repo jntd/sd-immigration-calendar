@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "source_id": "alliancesd",
+  "source_name": "Alliance San Diego",
+  "route": "page",
+  "title": "Volunteer at the 39th Annual All Peoples Celebration",
+  "start": "2027-01-18",
+  "end": null,
+  "location": "Balboa Park Activity Center, 2145 Park Blvd, San Diego, CA 92101",
+  "url": "https://www.alliancesd.org/event/volunteer-at-the-39th-annual-all-peoples-celebration/",
+  "description": "",
+  "categories": [],
+  "check_note": "Read automatically from the Alliance San Diego events page; time not given, and a series may have more dates on its own page",
+  "note": ""
+ },
+ {
+  "source_id": "alliancesd",
+  "source_name": "Alliance San Diego",
+  "route": "page",
+  "title": "39th Annual All Peoples Celebration",
+  "start": "2027-01-18T09:00",
+  "end": null,
+  "location": "Balboa Park Activity Center, 2145 Park Blvd, San Diego, CA 92101",
+  "url": "https://www.alliancesd.org/event/39th-annual-all-peoples-celebration/",
+  "description": "",
+  "categories": [
+   "Events"
+  ],
+  "check_note": "Read automatically from the Alliance San Diego events page; end time not given, and a series may have more dates on its own page",
+  "note": ""
+ }
+]
