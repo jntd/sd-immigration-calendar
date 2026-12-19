@@ -23,9 +23,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca0@sdcl.bibliocommons.com
-DTSTAMP:20261217T182831Z
-LAST-MODIFIED:20261217T182831Z
-SEQUENCE:1866
+DTSTAMP:20261219T173933Z
+LAST-MODIFIED:20261219T173933Z
+SEQUENCE:1913
 DTSTART;TZID=America/Los_Angeles:20261222T150000
 DTEND;TZID=America/Los_Angeles:20261222T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
@@ -40,9 +40,9 @@ CATEGORIES:Spanish,Tabling,Jobs & money,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca2@sdcl.bibliocommons.com
-DTSTAMP:20261217T182831Z
-LAST-MODIFIED:20261217T182831Z
-SEQUENCE:1866
+DTSTAMP:20261219T173933Z
+LAST-MODIFIED:20261219T173933Z
+SEQUENCE:1913
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
@@ -54,5 +54,32 @@ DESCRIPTION:Employee Development Department will be in the library providin
  ttps://sdcl.bibliocommons.com/events/6a8b864d29a7dd0d67460ca2\nListed by: 
  San Diego County Library
 CATEGORIES:Spanish,Tabling,Jobs & money,Possibly relevant
+END:VEVENT
+BEGIN:VEVENT
+UID:5844ef905d581aabe610@sd-immigration-calendar
+DTSTAMP:20261219T173933Z
+LAST-MODIFIED:20261219T173933Z
+SEQUENCE:1913
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DESCRIPTION:More info: https://www.alliancesd.org/event/volunteer-at-the-39
+ th-annual-all-peoples-celebration/\nListed by: Alliance San Diego
+SUMMARY:Volunteer at the 39th Annual All Peoples Celebration
+LOCATION:Balboa Park Activity Center\, 2145 Park Blvd\, San Diego\, CA 9210
+ 1
+CATEGORIES:Community & culture,Possibly relevant
+END:VEVENT
+BEGIN:VEVENT
+UID:9a2b8631d4a70060db06@sd-immigration-calendar
+DTSTAMP:20261219T173933Z
+LAST-MODIFIED:20261219T173933Z
+SEQUENCE:1913
+DTSTART;TZID=America/Los_Angeles:20270118T090000
+DESCRIPTION:More info: https://www.alliancesd.org/event/39th-annual-all-peo
+ ples-celebration/\nListed by: Alliance San Diego
+SUMMARY:39th Annual All Peoples Celebration
+LOCATION:Balboa Park Activity Center\, 2145 Park Blvd\, San Diego\, CA 9210
+ 1
+CATEGORIES:Community & culture,Possibly relevant
 END:VEVENT
 END:VCALENDAR
