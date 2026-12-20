@@ -1,15 +1,15 @@
 # Calendar status
 
-Last automated run: 2026-12-19 09:39 Pacific
+Last automated run: 2026-12-20 09:48 Pacific
 
-Published: 31 events (feeds changed: all, possibly)
+Published: 35 events (feeds changed: all, citizenship-legal, esl)
 
 | Feed | Events |
 |---|---|
-| all | 31 |
-| citizenship-legal | 7 |
+| all | 35 |
+| citizenship-legal | 8 |
 | rights-civic | 0 |
-| esl | 18 |
+| esl | 21 |
 | tabling | 2 |
 | possibly | 4 |
 
@@ -17,20 +17,20 @@ Published: 31 events (feeds changed: all, possibly)
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 35 |
-| oceanside | ok | 26 |
+| sdcl | ok | 37 |
+| oceanside | ok | 28 |
 | escondido | ok | 2 |
-| coronado | ok | 19 |
-| lassd | FAILED (12 in a row): the address did not return a calendar feed | last good copy kept |
-| sdvlp | FAILED (6 in a row): the address did not return a calendar feed | last good copy kept |
-| maac | ok | 4 |
+| coronado | ok | 23 |
+| lassd | FAILED (13 in a row): the address did not return a calendar feed | last good copy kept |
+| sdvlp | FAILED (7 in a row): the address did not return a calendar feed | last good copy kept |
+| maac | ok | 5 |
 | casafamiliar | ok | 1 |
 | jfs | ok | 0 |
 | alliancesd | ok | 2 |
 
 Carlsbad, Chula Vista, National City, Instagram and the other agency pages come from the monthly hand-run pass.
 
-## Waiting for a decision: 4 new titles
+## Waiting for a decision: 6 new titles
 
 New titles are held back from the calendar until the weekly AI pass judges them.
 
@@ -38,6 +38,8 @@ New titles are held back from the calendar until the weekly AI pass judges them.
 - coronado-pl: Poetry for the People: Poems of Identity and Self
 - casafamiliar: 2027 Día de Reyes Event
 - coronado-pl: Friends & Flowers: Grow a Blue-Ribbon Bloom
+- coronado-pl: Rose Pruning Workshop
+- coronado-pl: San Diego Shakespeare Society Staged Reading: Henry VI, Part 3 (Part 1)
 
 ## Handout
 
