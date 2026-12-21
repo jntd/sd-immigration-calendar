@@ -22,27 +22,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:69a235101e64afd01e5ea0b6@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
-DTSTART;TZID=America/Los_Angeles:20261221T100000
-DTEND;TZID=America/Los_Angeles:20261221T130000
-SUMMARY:Office of Immigrant and Refugee Affairs Information Table
-LOCATION:El Cajon Branch Library\, 201 E. Douglas\, El Cajon\, CA 92020
-DESCRIPTION:The County of San Diego\, Health and Human Services Agency\, De
- partment of Homeless Solutions and Equitable Communities\, Office of Immig
- rant and Refugee Affairs serves as the regional expert and lead in immigra
- nt and refugee affairs and provides resources and information through a va
- riety of …\n\nMore info: https://sdcl.bibliocommons.com/events/69a235101
- e64afd01e5ea0b6\nListed by: San Diego County Library
-CATEGORIES:Immigration legal,Tabling
-END:VEVENT
-BEGIN:VEVENT
 UID:69488c3a8b29ea2800c55cd5@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20261223T173000
 DTEND;TZID=America/Los_Angeles:20261223T184500
 SUMMARY:Pathways to Citizenship Tutoring Hour
@@ -56,9 +39,9 @@ CATEGORIES:Spanish,Citizenship,ESL
 END:VEVENT
 BEGIN:VEVENT
 UID:69488c3a8b29ea2800c55cd6@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20261230T173000
 DTEND;TZID=America/Los_Angeles:20261230T184500
 SUMMARY:Pathways to Citizenship Tutoring Hour
@@ -72,9 +55,9 @@ CATEGORIES:Spanish,Citizenship,ESL
 END:VEVENT
 BEGIN:VEVENT
 UID:6a60025aa41369ab2c67c04b@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20270105T123000
 DTEND;TZID=America/Los_Angeles:20270105T153000
 SUMMARY:Clases de Ciudadanía por VAS Escuela para Adultos
@@ -89,9 +72,9 @@ CATEGORIES:Spanish,Citizenship
 END:VEVENT
 BEGIN:VEVENT
 UID:69488c3a8b29ea2800c55cd7@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20270106T173000
 DTEND;TZID=America/Los_Angeles:20270106T184500
 SUMMARY:Pathways to Citizenship Tutoring Hour
@@ -105,9 +88,9 @@ CATEGORIES:Spanish,Citizenship,ESL
 END:VEVENT
 BEGIN:VEVENT
 UID:6a60025aa41369ab2c67c04c@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20270112T123000
 DTEND;TZID=America/Los_Angeles:20270112T153000
 SUMMARY:Clases de Ciudadanía por VAS Escuela para Adultos
@@ -122,9 +105,9 @@ CATEGORIES:Spanish,Citizenship
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0f76b9bc2a2300335272c6@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20270113T173000
 DTEND;TZID=America/Los_Angeles:20270113T183000
 SUMMARY:Pathways to Citizenship Tutoring Hour
@@ -138,9 +121,9 @@ CATEGORIES:Spanish,Citizenship,ESL
 END:VEVENT
 BEGIN:VEVENT
 UID:6a60025aa41369ab2c67c04d@sdcl.bibliocommons.com
-DTSTAMP:20261220T174811Z
-LAST-MODIFIED:20261220T174811Z
-SEQUENCE:1937
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
 DTSTART;TZID=America/Los_Angeles:20270119T123000
 DTEND;TZID=America/Los_Angeles:20270119T153000
 SUMMARY:Clases de Ciudadanía por VAS Escuela para Adultos
@@ -152,5 +135,21 @@ DESCRIPTION:La escuela de Adultos de Vista también ofrece clases de Ciudad
   a nivel Comienzo …\n\nMore info: https://sdcl.bibliocommons.com/events/
  6a60025aa41369ab2c67c04d\nListed by: San Diego County Library
 CATEGORIES:Spanish,Citizenship
+END:VEVENT
+BEGIN:VEVENT
+UID:6b0f76b9bc2a2300335272c7@sdcl.bibliocommons.com
+DTSTAMP:20261221T214125Z
+LAST-MODIFIED:20261221T214125Z
+SEQUENCE:1965
+DTSTART;TZID=America/Los_Angeles:20270120T173000
+DTEND;TZID=America/Los_Angeles:20270120T183000
+SUMMARY:Pathways to Citizenship Tutoring Hour
+LOCATION:Vista Branch Library\, 700 Eucalyptus Avenue\, Vista\, CA 92084
+DESCRIPTION:Pathways to Citizenship will provide ESL & Citizenship tutoring
+ . Learn more about specific eligibility requirements for naturalization. C
+ ome get information to help navigate the pathway to Citizenship.\n\nMore i
+ nfo: https://sdcl.bibliocommons.com/events/6b0f76b9bc2a2300335272c7\nListe
+ d by: San Diego County Library
+CATEGORIES:Spanish,Citizenship,ESL
 END:VEVENT
 END:VCALENDAR
