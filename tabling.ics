@@ -22,27 +22,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6930d6ff04caba2f00d32593@sdcl.bibliocommons.com
-DTSTAMP:20261222T195553Z
-LAST-MODIFIED:20261222T195553Z
-SEQUENCE:1987
-DTSTART;TZID=America/Los_Angeles:20261223T120000
-DTEND;TZID=America/Los_Angeles:20261223T160000
-SUMMARY:San Diego Law Library Information Table
-LOCATION:El Cajon Branch Library\, 201 E. Douglas\, El Cajon\, CA 92020
-DESCRIPTION:We are excited to partner with the San Diego Law Library to bri
- ng you access to legal databases and reference assistance. On the 2nd & 4t
- h Wednesday of the month\, from 12pm to 4pm\, a reference librarian from t
- he Law Library will be at our location. The Librarian can guide you to res
- ources to better …\n\nMore info: https://sdcl.bibliocommons.com/events/6
- 930d6ff04caba2f00d32593\nListed by: San Diego County Library
-CATEGORIES:Tabling
-END:VEVENT
-BEGIN:VEVENT
 UID:2598
-DTSTAMP:20261222T195553Z
-LAST-MODIFIED:20261222T195553Z
-SEQUENCE:1987
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
 DTSTART:20270107T180000Z
 DTEND:20270107T220000Z
 DESCRIPTION:More info: https://escondido.librarycalendar.com/event/law-libr
@@ -55,9 +38,9 @@ CATEGORIES:Tabling
 END:VEVENT
 BEGIN:VEVENT
 UID:2599
-DTSTAMP:20261222T195553Z
-LAST-MODIFIED:20261222T195553Z
-SEQUENCE:1987
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
 DTSTART:20270121T180000Z
 DTEND:20270121T220000Z
 DESCRIPTION:More info: https://escondido.librarycalendar.com/event/law-libr

@@ -23,9 +23,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6a8b864d29a7dd0d67460ca2@sdcl.bibliocommons.com
-DTSTAMP:20261223T193723Z
-LAST-MODIFIED:20261223T193723Z
-SEQUENCE:2011
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:TABLE: EDD Job Help--Búsqueda de Trabajo por EDD
@@ -40,9 +40,9 @@ CATEGORIES:Spanish,Tabling,Jobs & money,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:5844ef905d581aabe610@sd-immigration-calendar
-DTSTAMP:20261223T193723Z
-LAST-MODIFIED:20261223T193723Z
-SEQUENCE:2011
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 DESCRIPTION:More info: https://www.alliancesd.org/event/volunteer-at-the-39
@@ -54,9 +54,9 @@ CATEGORIES:Community & culture,Possibly relevant
 END:VEVENT
 BEGIN:VEVENT
 UID:9a2b8631d4a70060db06@sd-immigration-calendar
-DTSTAMP:20261223T193723Z
-LAST-MODIFIED:20261223T193723Z
-SEQUENCE:2011
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
 DTSTART;TZID=America/Los_Angeles:20270118T090000
 DESCRIPTION:More info: https://www.alliancesd.org/event/39th-annual-all-peo
  ples-celebration/\nListed by: Alliance San Diego
@@ -64,5 +64,22 @@ SUMMARY:39th Annual All Peoples Celebration
 LOCATION:Balboa Park Activity Center\, 2145 Park Blvd\, San Diego\, CA 9210
  1
 CATEGORIES:Community & culture,Possibly relevant
+END:VEVENT
+BEGIN:VEVENT
+UID:4720-1800439200-1800442800@www.lassd.org
+DTSTAMP:20261224T193245Z
+LAST-MODIFIED:20261224T193245Z
+SEQUENCE:2035
+DTSTART;TZID=America/Los_Angeles:20270120T100000
+DTEND;TZID=America/Los_Angeles:20270120T110000
+SUMMARY:Fair Housing Basics
+LOCATION:https://www.lassd.org/event/fair-housing-basics-47/
+DESCRIPTION:Fair Housing Basics on January 20\, 2027\, 10:00 AM – 11:00 A
+ M at: https://attendee.gotowebinar.com/register/962725145002579543 Join Le
+ gal Aid for a free series of brief presentations covering common fair hous
+ ing issues and how the law applies. This training is open to anyone.\n\nMo
+ re info: https://www.lassd.org/event/fair-housing-basics-47/\nListed by: L
+ egal Aid Society of San Diego
+CATEGORIES:Housing,Rights & civic,Possibly relevant
 END:VEVENT
 END:VCALENDAR
