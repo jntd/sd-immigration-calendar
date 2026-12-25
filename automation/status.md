@@ -1,8 +1,8 @@
 # Calendar status
 
-Last automated run: 2026-12-24 11:32 Pacific
+Last automated run: 2026-12-25 11:20 Pacific
 
-Published: 38 events (feeds changed: all, citizenship-legal, esl, tabling, possibly)
+Published: 38 events (no change since the last run)
 
 | Feed | Events |
 |---|---|
@@ -17,12 +17,12 @@ Published: 38 events (feeds changed: all, citizenship-legal, esl, tabling, possi
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 33 |
-| oceanside | ok | 30 |
+| sdcl | ok | 34 |
+| oceanside | ok | 29 |
 | escondido | ok | 3 |
-| coronado | ok | 24 |
+| coronado | ok | 26 |
 | lassd | ok | 1 |
-| sdvlp | FAILED (11 in a row): the address did not return a calendar feed | last good copy kept |
+| sdvlp | FAILED (12 in a row): the address did not return a calendar feed | last good copy kept |
 | maac | ok | 7 |
 | casafamiliar | ok | 1 |
 | jfs | ok | 0 |
