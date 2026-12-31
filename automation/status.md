@@ -1,41 +1,42 @@
 # Calendar status
 
-Last automated run: 2026-12-30 15:40 Pacific
+Last automated run: 2026-12-31 12:34 Pacific
 
-Published: 48 events (feeds changed: all, esl)
+Published: 51 events (feeds changed: all, citizenship-legal, tabling, possibly)
 
 | Feed | Events |
 |---|---|
-| all | 48 |
+| all | 51 |
 | citizenship-legal | 9 |
 | rights-civic | 0 |
 | esl | 33 |
-| tabling | 2 |
-| possibly | 4 |
+| tabling | 4 |
+| possibly | 5 |
 
 ## Sources collected automatically
 
 | Source | Result | Events in window |
 |---|---|---|
-| sdcl | ok | 39 |
+| sdcl | ok | 50 |
 | oceanside | ok | 37 |
 | escondido | ok | 3 |
 | coronado | ok | 33 |
 | lassd | ok | 1 |
-| sdvlp | FAILED (17 in a row): the address did not return a calendar feed | last good copy kept |
+| sdvlp | FAILED (18 in a row): the address did not return a calendar feed | last good copy kept |
 | maac | ok | 7 |
 | casafamiliar | ok | 1 |
 | jfs | ok | 0 |
-| alliancesd | FAILED (2 in a row): the page layout changed; no event listings found | last good copy kept |
+| alliancesd | FAILED (3 in a row): the page layout changed; no event listings found | last good copy kept |
 
 Carlsbad, Chula Vista, National City, Instagram and the other agency pages come from the monthly hand-run pass.
 
-## Waiting for a decision: 10 new titles
+## Waiting for a decision: 11 new titles
 
 New titles are held back from the calendar until the weekly AI pass judges them.
 
 - coronado-pl: Poetry for the People: Poems of Identity and Self
 - casafamiliar: 2027 Día de Reyes Event
+- sdcl: Decluttering w/Healthy Adventures
 - coronado-pl: Friends & Flowers: Grow a Blue-Ribbon Bloom
 - coronado-pl: Rose Pruning Workshop
 - coronado-pl: San Diego Shakespeare Society Staged Reading: Henry VI, Part 3 (Part 1)

@@ -23,9 +23,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2598
-DTSTAMP:20261224T193245Z
-LAST-MODIFIED:20261224T193245Z
-SEQUENCE:2035
+DTSTAMP:20261231T203408Z
+LAST-MODIFIED:20261231T203408Z
+SEQUENCE:2204
 DTSTART:20270107T180000Z
 DTEND:20270107T220000Z
 DESCRIPTION:More info: https://escondido.librarycalendar.com/event/law-libr
@@ -37,10 +37,27 @@ STATUS:CONFIRMED
 CATEGORIES:Tabling
 END:VEVENT
 BEGIN:VEVENT
+UID:6b359827357d162f6abfddd0@sdcl.bibliocommons.com
+DTSTAMP:20261231T203408Z
+LAST-MODIFIED:20261231T203408Z
+SEQUENCE:2204
+DTSTART;TZID=America/Los_Angeles:20270113T120000
+DTEND;TZID=America/Los_Angeles:20270113T160000
+SUMMARY:San Diego Law Library Information Table
+LOCATION:El Cajon Branch Library\, 201 E. Douglas\, El Cajon\, CA 92020
+DESCRIPTION:We are excited to partner with the San Diego Law Library to bri
+ ng you access to legal databases and reference assistance. Starting in Feb
+ ruary\, on the 2nd & 4th Wednesday of the month\, from 12pm to 4pm\, a ref
+ erence librarian from the Law Library will be at our location. The Librari
+ an can guide you …\n\nMore info: https://sdcl.bibliocommons.com/events/6
+ b359827357d162f6abfddd0\nListed by: San Diego County Library
+CATEGORIES:Tabling
+END:VEVENT
+BEGIN:VEVENT
 UID:2599
-DTSTAMP:20261224T193245Z
-LAST-MODIFIED:20261224T193245Z
-SEQUENCE:2035
+DTSTAMP:20261231T203408Z
+LAST-MODIFIED:20261231T203408Z
+SEQUENCE:2204
 DTSTART:20270121T180000Z
 DTEND:20270121T220000Z
 DESCRIPTION:More info: https://escondido.librarycalendar.com/event/law-libr
@@ -49,6 +66,23 @@ SUMMARY:Law Library Support
 LOCATION:239 S Kalmia St\, Escondido\, CA\, 92025\, US
 ROOM:Partner Table (1F)
 STATUS:CONFIRMED
+CATEGORIES:Tabling
+END:VEVENT
+BEGIN:VEVENT
+UID:6b359827357d162f6abfddd1@sdcl.bibliocommons.com
+DTSTAMP:20261231T203408Z
+LAST-MODIFIED:20261231T203408Z
+SEQUENCE:2204
+DTSTART;TZID=America/Los_Angeles:20270127T120000
+DTEND;TZID=America/Los_Angeles:20270127T160000
+SUMMARY:San Diego Law Library Information Table
+LOCATION:El Cajon Branch Library\, 201 E. Douglas\, El Cajon\, CA 92020
+DESCRIPTION:We are excited to partner with the San Diego Law Library to bri
+ ng you access to legal databases and reference assistance. Starting in Feb
+ ruary\, on the 2nd & 4th Wednesday of the month\, from 12pm to 4pm\, a ref
+ erence librarian from the Law Library will be at our location. The Librari
+ an can guide you …\n\nMore info: https://sdcl.bibliocommons.com/events/6
+ b359827357d162f6abfddd1\nListed by: San Diego County Library
 CATEGORIES:Tabling
 END:VEVENT
 END:VCALENDAR

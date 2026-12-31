@@ -1,4 +1,4 @@
-# Compact copy of oceanside LibraryCalendar iCal feed via tools/collect.py; columns UID DTSTART DTEND SUMMARY LOCATION ROOM URL CATEGORIES STATUS DESCRIPTION (collected 2026-12-30; 368 events in feed)
+# Compact copy of oceanside LibraryCalendar iCal feed via tools/collect.py; columns UID DTSTART DTEND SUMMARY LOCATION ROOM URL CATEGORIES STATUS DESCRIPTION (collected 2026-12-31; 368 events in feed)
 :45777	:20261231T230000Z	:20270101T060000Z	:New Year's Eve Holiday			;VALUE=URI:https://oceansidepl.librarycalendar.com/event/new-years-eve-holiday-45777			
 :45778	:20270101T080000Z	:20270101T080000Z	:New Year's Day Holiday			;VALUE=URI:https://oceansidepl.librarycalendar.com/event/new-years-day-holiday-45778			
 :55498	:20270105T013000Z	:20270105T023000Z	:Cafecito: English Practice	:4700 N River Rd\, Oceanside\, CA\, 92057\, US		;VALUE=URI:https://oceansidepl.librarycalendar.com/event/cafecito-english-practice-55498	:Adult Education,Conversation Group,READS Learning Center	:CONFIRMED	

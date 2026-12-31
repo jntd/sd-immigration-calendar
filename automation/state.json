@@ -5,19 +5,19 @@
   "escondido": 0,
   "coronado": 0,
   "lassd": 0,
-  "sdvlp": 17,
+  "sdvlp": 18,
   "maac": 0,
   "casafamiliar": 0,
   "jfs": 0,
-  "alliancesd": 2
+  "alliancesd": 3
  },
  "last_collect": {
-  "date": "2026-12-30",
-  "window_end": "2027-01-30",
+  "date": "2026-12-31",
+  "window_end": "2027-01-31",
   "sources": {
    "sdcl": {
     "ok": true,
-    "events": 39
+    "events": 50
    },
    "oceanside": {
     "ok": true,
@@ -58,12 +58,14 @@
   }
  },
  "last_publish": {
-  "when": "2026-12-30 15:40",
-  "events": 48,
+  "when": "2026-12-31 12:34",
+  "events": 51,
   "held": false,
   "changed": [
    "all",
-   "esl"
+   "citizenship-legal",
+   "tabling",
+   "possibly"
   ]
  },
  "last_handout": {
